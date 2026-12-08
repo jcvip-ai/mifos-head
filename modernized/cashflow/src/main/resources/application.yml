@@ -1,0 +1,12 @@
+spring:
+  messages:
+    basename: cashflow_messages,request_messages
+    fallback-to-system-locale: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate.type.java_time_use_direct_jdbc: true
+  web:
+    resources:
+      add-mappings: false
