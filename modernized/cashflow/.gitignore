@@ -1,0 +1,3 @@
+target/
+# 平台外補丁：repo 根目錄 .gitignore 有 *.sql，否則 src/test/resources/schema.sql 會被排除
+!*.sql
