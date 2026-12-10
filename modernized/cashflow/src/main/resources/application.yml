@@ -1,0 +1,9 @@
+spring:
+  messages:
+    basename: cashflow_messages,request_messages
+    fallback-to-system-locale: false
+  jpa:
+    hibernate:
+      ddl-auto: update
+cashflow:
+  max-months: 600
